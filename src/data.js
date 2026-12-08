@@ -1026,6 +1026,21 @@ export const galleryData = [
             "/images/gallery-AUS-2026-7.jpg",
             "/images/gallery-AUS-2026-8.jpg"
         ]
+    },
+    {
+        id: 39,
+        title: "한국 전기화학회 2026 추계 학술발표회 및 워크숍",
+        date: "2026.11.18~11.21",
+        description: "제주 🌴",
+        thumbnail: "/images/gallery-JEJU-2026-1.jpg",
+        images: [
+            "/images/gallery-JEJU-2026-1.jpg",
+            "/images/gallery-JEJU-2026-2.jpg",
+            "/images/gallery-JEJU-2026-3.jpg",
+            "/images/gallery-JEJU-2026-4.jpg",
+            "/images/gallery-JEJU-2026-5.jpg",
+            "/images/gallery-JEJU-2026-6.jpg"
+        ]
     }
 ];
 
