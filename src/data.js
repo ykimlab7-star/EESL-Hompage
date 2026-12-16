@@ -1041,10 +1041,39 @@ export const galleryData = [
             "/images/gallery-JEJU-2026-5.jpg",
             "/images/gallery-JEJU-2026-6.jpg"
         ]
+    },
+    {
+        id: 40,
+        title: "제4회 ISMNM 2026 국제학술대회 참가 (Best Paper Award 🏆)",
+        date: "2026.12.10 ~ 2026.12.11",
+        description: "제주 🍊",
+        thumbnail: "/images/gallery-ISMNM-2026-1.jpg",
+        images: [
+            "/images/gallery-ISMNM-2026-1.jpg",
+            "/images/gallery-ISMNM-2026-2.jpg",
+            "/images/gallery-ISMNM-2026-3.jpg",
+            "/images/gallery-ISMNM-2026-4.jpg",
+            "/images/gallery-ISMNM-2026-5.jpg",
+            "/images/gallery-ISMNM-2026-6.jpg",
+            "/images/gallery-ISMNM-2026-7.jpg"
+        ]
     }
 ];
 
 export const newsData = [
+    {
+        id: 8,
+        date: "2026-12-11",
+        title: `Undergraduate Students Awarded <span class="font-bold text-blue-900">"Best Paper Award"</span> at 「ISMNM 2026」`,
+        content: `<span class="font-semibold text-gray-900">Taeyeon Kim</span>, <span class="font-semibold text-gray-900">Sunggyun Park</span>, <span class="font-semibold text-gray-900">Hyeonji Park</span>, and <span class="font-semibold text-gray-900">Yejin Eom</span> from the Department of Battery Convergence Engineering, together with <span class="font-semibold text-gray-900">Seunghun Park</span> from the Department of Chemical Engineering (advised by <span class="font-semibold text-gray-900">Professor Youngjin Kim</span>), received the <span class="font-bold text-blue-900">Best Paper Award</span> in the poster session at the 4th International Symposium on Micro & Nano Manufacturing (ISMNM 2026), held in Jeju on December 11, 2026.
+
+In their awarded study, titled <span class="italic font-medium">"Coffee-Oil-Coated Hard Carbon from Spent Coffee Grounds as a Fully Waste-Derived Anode for Sodium-Ion Batteries,"</span> the team developed a sustainable approach using spent coffee grounds from local cafés in Gangwon Province to simultaneously produce both a sodium-ion battery anode and its surface coating. After extracting oil from the coffee grounds, the remaining solid residue was carbonized into hard carbon, while the extracted oil was coated onto the surface and heat-treated to form a protective carbon layer without requiring additional coating materials.
+
+Electrochemical testing showed that the coffee-oil-coated hard carbon achieved an approximately <span class="font-semibold text-gray-900">42% higher reversible capacity</span> per unit mass compared to uncoated hard carbon. Combining electrochemical experiments with computational methods such as molecular dynamics simulations, the students also clarified the mechanism behind this performance improvement.
+
+Poster presenter <span class="font-semibold text-gray-900">Sunggyun Park</span> shared, "Although presenting our research in English at an international symposium felt challenging, we achieved this great outcome thanks to the support of my teammates and the generous guidance of Professor Youngjin Kim."`,
+        image: "/images/news 8.png"
+    },
     {
         id: 7,
         date: "2026-09-18",
